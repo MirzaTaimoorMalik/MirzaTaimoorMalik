@@ -65,13 +65,13 @@ Visual Studio Code
 <a href="https://github.com/mirzataimoormalik">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/taimoor-malik-69637a444/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 </p>
 
 <p align="center">
-📧 Email: <b>Add Your Email Address</b>
+📧 Email: <b>taimoormalik78789800@gmail.com</b>
 </p>
 
 <h3 align="center">💫 My Motto</h3>
